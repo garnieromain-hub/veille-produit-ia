@@ -42,9 +42,11 @@ mais un axe absent plusieurs semaines de suite mérite une recherche ciblée.
   `notes/` par `outils/generer_page.py`, publiée sur GitHub Pages (voir « Page web »).
 - `sources/` : une fiche par source analysée, nommée `AAAA-MM-JJ-slug.md`.
 - `notes/` : notes de veille compilées, nommées `AAAA-MM-JJ-theme.md`.
-- `rd/backlog.md` : backlog de mon sujet de R&D OCTO (sujet principal, épopées,
-  sujets candidats, questions ouvertes, journal). Quand on travaille sur la R&D,
-  partir de ce fichier et le tenir à jour (statuts, journal, date de mise à jour).
+- Mon sujet de R&D OCTO (backlog « l'agent comme produit ») vit dans un autre
+  projet, privé : `garnieromain-hub/backlog-produit-romain`. Il s'appuie sur les
+  fiches et notes d'ici. Ne pas y travailler depuis ce projet ; ici, on ne fait
+  que la veille, y compris le thème dédié « l'agent comme produit » qui
+  l'alimente.
 
 ## Veille
 - Toute demande de veille (un thème, une période, la veille hebdo) est confiée
@@ -94,13 +96,13 @@ existante.
 
 ## Noms de personnes et confidentialité
 Le dépôt est public. Avant tout commit d'un contenu qui n'est pas une fiche
-de veille (backlog R&D, journal, notes de travail, pitch…) :
+de veille (notes de travail, pitch…) :
 - repérer les noms de personnes (collègues OCTO, clients, contacts) ;
 - par défaut, les retirer, ou me demander s'il faut les garder. Ne jamais les
   pousser sans mon accord explicite pour ce nom-là.
 - Les auteurs publics cités dans les fiches de veille (Cagan, Torres,
   journalistes, auteurs des articles) restent : ils font partie de la source.
-  En revanche, dans `rd/` et les notes de travail, un collègue OCTO n'est pas
+  En revanche, dans les notes de travail, un collègue OCTO n'est pas
   nommé, même s'il est l'auteur d'un article public : on désigne son travail
   par son sujet.
 
